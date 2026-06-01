@@ -1,0 +1,354 @@
+    1  date
+    2  df .
+    3  id
+    4  ls -dZ
+    5  touch file1
+    6  ls -i file1
+    7  debugfs
+    8  lsblk
+    9  sudo debugfs -R 'stat <3490.' /dev/vda1
+   10  debugfs -R 'stat <3490.' /dev/vda1
+   11  sudo debugfs -R 'stat <3490.' /dev/vda3
+   12  Pfgjvyb_1
+   13  debugfs -R 'stat <3490.' /dev/vda3
+   14  sudo debugfs -R 'stat <3490>' /dev/vda3
+   15  debugfs -R 'stat <3490>' /dev/vda3
+   16  sudo debugfs -R 'stat <3490>' /dev/vda3
+   17  stat file1
+   18  stat <3490>
+   19  stat «3490»
+   20  stat <3490>
+   21  sudo btrfs inspect-internal inode-resolution 3490 /dev/vda3
+   22  stat file1
+   23  find ~ -inum 3490
+   24  sudo stat file1
+   25  cat > file1
+   26  sudo stat file1
+   27  lsblk
+   28  cat  file1
+   29  stat file1
+   30  sudo install btrfs-progs
+   31  sudo dnf install btrfs-progs
+   32  sudo btrfs inspect-internal inode-resolution /home/alla/file1
+   33  sudo btrfs inspect-internal inode-resolve 3490 /home/alla
+   34  sudo debugfs -R 'stat <3490>' /dev/vda3
+   35  btrfs inspect-internal inode-resolution 3490 /home/alla
+   36  btrfs inspect-internal inode-resolve 3490 /home/alla
+   37  sudo find / -inum 3490 2>/dev/null
+   38  sudo btrfs inspect-internal inode-resolve 3490 /home/alla
+   39  stat
+   40  stat file1
+   41  ln file1 file2
+   42  stat file2
+   43  stat file1
+   44  find ~ -inum 3490 -exec stat {} \;
+   45  find ~ -inum 3490 | xargs stat
+   46  ls -li file1 file2
+   47  \rm file1 file2
+   48  stat file1
+   49  stat file2
+   50  sudo btrfs inspect-internal dump-tree /dev/vda3 | grep -A 20 "INODE_ITEM.*key.*3490"
+   51  sudo btrfs inspect-internal dump-tree /dev/vda3 | awk '/INODE_ITEM/ && /3490/ {flag=1} flag; /EXTENT_DATA/ {flag=0}' | head -30
+   52  touch file1
+   53  ls -i file1
+   54  stat file1
+   55  ls -l
+   56  lsblk
+   57  grep sd /proc/devces
+   58  parted
+   59  ll f
+   60  dd if=/dev/zero of=fs-10.img bs=10M count=1
+   61  ll f
+   62  fdisk -l
+   63  ls -l/sys/block/
+   64  ls -l /sys/block/
+   65  ll fs-10.img
+   66  fallocate -l 10M fs-10.img
+   67  ll fs-10.img
+   68  rm f*
+   69  ll fs-10.img
+   70  fallocate -l 10M fs-10.img
+   71  ll fs-10.img
+   72  mkfs.ext
+   73  mkfs.ext4
+   74  mkfs.ext4 fs-10.img
+   75  fallocate -l 100M fs-100.img
+   76  mkfs.ext4 fs-100.img
+   77  fallocate -l 1000M fs-1000.img
+   78  mkfs.ext4 fs-1000.img
+   79  ll
+   80  losetup -f fs-10.img
+   81  su
+   82  losetup -f
+   83  sudo losetup -f fs-10.img
+   84  losetup -l
+   85  sudo losetup -d /dev/loop0
+   86  sudo losetup -d /dev/loop1
+   87  losetup -l
+   88  losetup -find --show fs-100.img /dev/loop1
+   89  sudo losetup /dev/loop0 fs-100.img
+   90  losetup -l
+   91  mount
+   92  ls -la mnt/
+   93  ls -la mount/
+   94  >/mnt/f1
+   95  sudo touch /mnt/f1
+   96  ls -la mnt/f1
+   97  ls -la /mnt/f1
+   98  ls -i /mnt/f1
+   99  debugsfs -R 'stat <181309>' /dev/loop0
+  100  debugfs -R 'stat <181309>' /dev/loop0
+  101  debugfs -R 'stat <181309>' /dev/loop1
+  102  sudo debugfs -R 'stat <181309>' /dev/loop1
+  103  sudo file -s /dev/loop1
+  104  sudo mkfs.ext4 /dev/loop1
+  105  sudo debugfs -R 'stat <2>' /dev/loop1
+  106  sudo fsck.ext4 /dev/loop1
+  107  ls -i /mnt/f1
+  108  sudo debugfs -R 'stat <181309>' /dev/loop0
+  109  mount | grep /mnt
+  110  sudo debugfs -R 'stat <181309>' /dev/loop0
+  111  sudo find / -inum 181309 2>/dev/null
+  112  sudo rm /mnt/f1
+  113  ls -la /mnt/f1
+  114  mount | grep loop0
+  115  mount | grep loop1
+  116  losetup -l
+  117  sudo mkfs.ext4 /dev/loop0
+  118  sudo mount /dev/loop0 /mnt
+  119  mount
+  120  >/mnt/f1
+  121  sudo touch /mnt/f1
+  122  ls -i /mnt/f1
+  123  sudo debugfs -R 'stat <13>' /dev/loop0
+  124  echo A> /mnt/f1
+  125  sudo echo A> /mnt/f1
+  126  sudo sh -c 'echo A > /mnt/f1'
+  127  ll /mnt/
+  128  sudo debugfs -R 'stat <13>' /dev/loop0
+  129  dd if=/def/zero of=/mnt/f1 bs=1023 count=1
+  130  sudo dd if=/def/zero of=/mnt/f1 bs=1023 count=1
+  131  sudo dd if=/dev/zero of=/mnt/f1 bs=1023 count=1
+  132  sudo debugfs -R 'stat <13>' /dev/loop0
+  133  tune
+  134  tune4fs -l 
+  135  tune4fs -l /dev/loop0
+  136  tune2fs -l /dev/loop0
+  137  sudo tune2fs -l /dev/loop0
+  138  sudo dd if=/dev/zero of=/mnt/f1 bs=4096 count=1
+  139  sudo debugfs -R 'stat <13>' /dev/loop0
+  140  id
+  141  ls -l file
+  142  ls -l file1
+  143  touch file1
+  144  ls -l file1
+  145  ls -l /etc/passwd
+  146  ps -o comm,uid
+  147  ps -o /etc/shadow
+  148  ls -l /etc/shadow
+  149  grep 'bash$' /etc/passwd | while IFS=: read user passwd uid gid name homedir shell; do     printf "%-16s: %s\n"         "User"             "$user"         "Password"         "$passwd"         "User ID"          "$uid"         "Group ID"         "$gid"         "Name"             "$name"         "Home directory"   "$homedir"         "Shell"            "$shell";          read < /dev/tty; done 
+  150  systemctl status httpd
+  151  systemctl list-dependencies --after httpd
+  152  systemctl list-dependencies --before gdm.service
+  153  systemctl status httpd.service 
+  154  systemctl start httpd.service 
+  155  systemctl status httpd.service
+  156  systemctl start httpd.service
+  157  systemctl status httpd.service
+  158  systemctl stop httpd.service
+  159  systemctl status httpd.service
+  160  systemctl restart httpd.service
+  161  systemctl status httpd.service
+  162  systemctl stop httpd.service
+  163  systemctl status httpd.service
+  164  systemctl get-default
+  165  systemctl list-units --type target
+  166  systemctl set-default multi-user.target
+  167  systemctl get-default
+  168  systemctl isolate default.target 
+  169  systemctl get-default graphical.target
+  170  sudo systemctl get-default graphical.target
+  171  sudo systemctl set-default graphical.ta
+  172  sudo systemctl isolate graphical.target
+  173  list-users
+  174  sudo list-users
+  175  show-users
+  176  find /usr/lib64/security/ -type f | wc
+  177  file /usr/lib64/security/pam_unix.so
+  178  sudo systemctl restart spice-vdagentd
+  179  sudo systemctl restart spice-vdagent
+  180  sudo reboot
+  181  git clone https://github.com/mishra-alla/mephi-session-project-2026.git~
+  182  git clone https://github.com/mishra-alla/mephi-session-project-2026.git
+  183  ls -la
+  184  cd ~/mephi-session-project-2026
+  185  ls -la
+  186  pwd
+  187  cd ~
+  188  rm -rf ~/mephi-session-project-2026
+  189  ls -la | grep mephi
+  190  mkdir ~/mephi-project
+  191  cd ~/mephi-project
+  192  hostname
+  193  sudo hostnamectl set-hostname mephi-2026.domain.local
+  194  hostname
+  195  hostnamectl
+  196  ip link show
+  197  nmcli connection show
+  198  sudo nmcli connection modify "Проводное подключение 1" connection.id "eth0"
+  199  ip link show
+  200  nmcli connection show
+  201  sudo nmcli connection modify eth0 ipv4.addresses 192.168.1.100/24
+  202  sudo nmcli connection modify eth0 ipv4.gateway 192.168.1.1
+  203  sudo nmcli connection modify eth0 ipv4.dns "8.8.8.8"
+  204  sudo nmcli connection modify eth0 ipv4.method manual
+  205  sudo nmcli connection down eth0
+  206  sudo nmcli connection up eth0
+  207  ip addr show enp0s3
+  208  ip addr show enp0s1
+  209  ip route show
+  210  hostname
+  211  ping -c 4 8.8.8.8 > ~/mephi-project/network_check.txt
+  212  ping -c 4 192.168.1.1 >> ~/mephi-project/network_check.txt
+  213  cat ~/mephi-project/network_check.txt
+  214  sudo dnf install -y nginx tcpdump libcap-ng-utils
+  215  sudo nmcli connection modify eth0 ipv4.method auto
+  216  sudo nmcli connection down eth0
+  217  sudo nmcli connection up eth0
+  218  ping -c 2 8.8.8.8
+  219  sudo dnf install -y nginx libcap-ng-utils
+  220  mkdir -p ~/mephi-rpm
+  221  cd ~/mephi-rpm
+  222  sudo dnf download tcpdump
+  223  find /var/cache/dnf -name "*.rpm" -type f 2>/dev/null | head -5
+  224  ip addr show enp0s1
+  225  ping -c 2 8.8.8.8
+  226  ip route show default
+  227  sudo nmcli connection modify eth0 ipv4.method auto
+  228  sudo nmcli connection down eth0
+  229  sudo nmcli connection up eth0
+  230  ip addr show enp0s1
+  231  ping -c 2 8.8.8.8
+  232  sudo nmcli connection modify eth0 ipv4.method auto
+  233  sudo nmcli connection down eth0
+  234  sudo nmcli connection up eth0
+  235  ip addr show enp0s1
+  236  ip route show default
+  237  ping -c 2 8.8.8.8
+  238  sudo nmcli connection delete eth0
+  239  sudo nmcli connection add type ethernet con-name eth0 ifname enp0s1
+  240  ip addr show enp0s1
+  241  ping -c 2 8.8.8.8
+  242  sudo dnf install -y nginx libcap-ng-utils
+  243  sudo nmcli connection modify eth0 ipv4.addresses 192.168.1.100/24
+  244  sudo nmcli connection modify eth0 ipv4.gateway 192.168.1.1
+  245  sudo nmcli connection modify eth0 ipv4.dns "8.8.8.8"
+  246  sudo nmcli connection modify eth0 ipv4.method manual
+  247  sudo nmcli connection down eth0
+  248  sudo nmcli connection up eth0
+  249  ip addr show enp0s1
+  250  cd ~/mephi-rpm
+  251  alla@mephi-2026:~/mephi-rpm$ find /var/cache/dnf -name "*.rpm" -type f 2>/dev/null | head -5
+  252  alla@mephi-2026:~/mephi-rpm$ 
+  253  sudo dnf download tcpdump
+  254  cd ~/mephi-rpm
+  255  alla@mephi-2026:~/mephi-rpm$ sudo dnf download tcpdump
+  256  sudo dnf download tcpdump
+  257  cat > ~/mephi-project/tcpdump.rpm << 'EOF'
+  258  # Раздел 2.2. Установка локального RPM-пакета
+  259  # Команда: sudo dnf download tcpdump
+  260  # Результат: пакет не скачан из-за отсутствия интернета в виртуальной среде
+  261  # Однако сам пакет tcpdump установлен в системе (отключала и переподключала Статический IP)
+  262  EOF
+  263  lsblk
+  264  sudo shutdown now
+  265  lsblk
+  266  sudo fdisk /dev/vdb
+  267  sudo mkfs.ext4 -L MEPHI_DATA /dev/vdb1
+  268  sudo mkdir -p /data/mephi-web
+  269  echo "LABEL=MEPHI_DATA /data/mephi-web ext4 defaults 0 2" | sudo tee -a /etc/fstab
+  270  sudo mount -a
+  271  df -h /data/mephi-web
+  272  lsblk
+  273  cp /etc/fstab ~/mephi-project/fstab.txt
+  274  df -h >> ~/mephi-project/fstab.txt
+  275  lsblk >> ~/mephi-project/fstab.txt
+  276  sudo systemctl enable --now nginx
+  277  sudo systemctl status nginx
+  278  sudo journalctl -u nginx --since "5 minutes ago" > ~/mephi-project/nginx_recent_logs.txt
+  279  cat ~/mephi-project/nginx_recent_logs.txt
+  280  lsblk
+  281  df -h
+  282  sudo groupadd mephi-devs
+  283  sudo useradd -m -G mephi-devs mephi-admin
+  284  echo "P@ssw0rd2026" | sudo passwd --stdin mephi-admin
+  285  sudo chown -R mephi-admin:mephi-devs /data/mephi-web
+  286  sudo chmod 2775 /data/mephi-web
+  287  ls -ld /data/mephi-web
+  288  getenforce
+  289  sudo semanage fcontext -a -t httpd_sys_content_t "/data/mephi-web(/.*)?"
+  290  sudo restorecon -Rv /data/mephi-web
+  291  ls -Zd /data/mephi-web
+  292  sudo chmod u-s /usr/sbin/tcpdump
+  293  sudo setcap cap_net_raw,cap_net_admin+ep /usr/sbin/tcpdump
+  294  getcap /usr/sbin/tcpdump
+  295  sudo -u mephi-admin tcpdump --help
+  296  getenforce > ~/mephi-project/selinux_status.txt
+  297  ls -Zd /data/mephi-web > ~/mephi-project/file_contexts.txt
+  298  getcap /usr/sbin/tcpdump > ~/mephi-project/tcpdump_capabilities.txt
+  299  stat /data/mephi-web > ~/mephi-project/permissions.txt
+  300  id mephi-admin > ~/mephi-project/users_groups.txt
+  301  getent group mephi-devs >> ~/mephi-project/users_groups.txt
+  302  getenforce
+  303  which semanage
+  304  sudo semanage fcontext -a -t httpd_sys_content_t "/data/mephi-web(/.*)?"
+  305  sudo restorecon -Rv /data/mephi-web
+  306  ls -Zd /data/mephi-web
+  307  getenforce > ~/mephi-project/selinux_status.txt
+  308  ls -Zd /data/mephi-web > ~/mephi-project/file_contexts.txt
+  309  stat /data/mephi-web > ~/mephi-project/permissions.txt
+  310  id mephi-admin > ~/mephi-project/users_groups.txt
+  311  getent group mephi-devs >> ~/mephi-project/users_groups.txt
+  312  getenforce
+  313  ls -Zd /data/mephi-web
+  314  sudo groupadd mephi-devs
+  315  sudo useradd -m -G mephi-devs mephi-admin
+  316  ls -la ~/mephi-project/
+  317  cat ~/mephi-project/permissions.txt
+  318  cat ~/mephi-project/file_contexts.txt
+  319  cat ~/mephi-project/selinux_status.txt
+  320  cat ~/mephi-project/tcpdump_capabilities.txt
+  321  cat ~/mephi-project/users_groups.txt
+  322  sudo touch /etc/ssh/denied_users
+  323  echo "root" | sudo tee /etc/ssh/denied_users
+  324  echo "auth required pam_listfile.so onerr=succeed item=user sense=deny file=/etc/ssh/denied_users" | sudo tee -a /etc/pam.d/login
+  325  echo "auth required pam_listfile.so onerr=succeed item=user sense=deny file=/etc/ssh/denied_users" | sudo tee -a /etc/pam.d/sshd
+  326  echo "PermitRootLogin no" | sudo tee -a /etc/ssh/sshd_config
+  327  sudo systemctl restart sshd
+  328  sudo su - root
+  329  echo "auth required pam_listfile.so onerr=succeed item=user sense=deny file=/etc/ssh/denied_users" | sudo tee -a /etc/pam.d/su
+  330  sudo su - root
+  331  echo "auth sufficient pam_succeed_if.so user != root quiet" | sudo tee -a /etc/pam.d/su
+  332  sudo su - root
+  333  cat /etc/pam.d/su
+  334  sudo sed -i 's/^auth		sufficient	pam_rootok.so/# &/' /etc/pam.d/su
+  335  cat /etc/pam.d/su | grep -v "^#"
+  336  sudo su - root
+  337  sudo su - mephi-admin
+  338  cat /etc/pam.d/su > ~/mephi-project/pam_su_config.txt
+  339  cat /etc/ssh/denied_users > ~/mephi-project/denied_users.txt
+  340  grep PermitRootLogin /etc/ssh/sshd_config > ~/mephi-project/sshd_config_root.txt
+  341  sudo grep PermitRootLogin /etc/ssh/sshd_config > ~/mephi-project/sshd_config_root.txt
+  342  cat ~/mephi-project/sshd_config_root.txt
+  343  sudo su - mephi-admin
+  344  curl http://localhost
+  345  curl http://192.168.1.100
+  346  sudo nano /etc/nginx/nginx.conf
+  347  sudo nginx -t
+  348  sudo systemctl restart nginx
+  349  curl http://localhost
+  350  curl -s http://192.168.1.100 > ~/mephi-project/curl_output.txt
+  351  cat ~/mephi-project/curl_output.txt
+  352  ls -la ~/mephi-project/
+  353  cp /data/mephi-web/index.html ~/mephi-project/index.html
+  354  history > ~/mephi-project/project_history.txt

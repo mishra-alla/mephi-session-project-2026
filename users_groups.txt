@@ -1,0 +1,2 @@
+uid=5508(mephi-admin) gid=5511(mephi-admin) группы=5511(mephi-admin),5510(mephi-devs)
+mephi-devs:x:5510:mephi-admin
